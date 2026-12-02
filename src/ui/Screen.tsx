@@ -15,10 +15,7 @@ export function Screen({ children, footer, scroll = true }: Props) {
   const Body = scroll ? ScrollView : View;
   return (
     <SafeAreaView style={styles.root} edges={['bottom', 'left', 'right']}>
-      <Body
-        style={styles.body}
-        {...(scroll ? { contentContainerStyle: styles.content } : {})}
-      >
+      <Body style={styles.body} {...(scroll ? { contentContainerStyle: styles.content } : {})}>
         {scroll ? children : <View style={styles.content}>{children}</View>}
       </Body>
       {footer ? <View style={styles.footer}>{footer}</View> : null}

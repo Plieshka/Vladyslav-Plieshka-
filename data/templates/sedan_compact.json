@@ -1,0 +1,263 @@
+{
+  "id": "sedan_compact",
+  "bodyStyle": "sedan",
+  "doors": 4,
+  "class": "compact",
+  "note": "Узагальнений шаблон: розрахунок приблизний. Оціночні дані (coef, area_m2) — потребують перевірки майстром.",
+  "groups": [
+    {
+      "group": "body_panels",
+      "icon": "car-side",
+      "parts": [
+        {
+          "id": "hood",
+          "name": "Капот",
+          "name_en": "Hood",
+          "coef": 2.15,
+          "area_m2": 1.4,
+          "note": ""
+        },
+        {
+          "id": "roof",
+          "name": "Дах",
+          "name_en": "Roof",
+          "coef": 2.35,
+          "area_m2": 1.62,
+          "note": ""
+        },
+        {
+          "id": "front_fender_left",
+          "name": "Переднє крило ліве",
+          "name_en": "Front fender, left",
+          "coef": 1.45,
+          "area_m2": 0.5,
+          "note": ""
+        },
+        {
+          "id": "front_fender_right",
+          "name": "Переднє крило праве",
+          "name_en": "Front fender, right",
+          "coef": 1.45,
+          "area_m2": 0.5,
+          "note": ""
+        },
+        {
+          "id": "front_door_left",
+          "name": "Передні двері ліві",
+          "name_en": "Front door, left",
+          "coef": 1.8,
+          "area_m2": 0.85,
+          "note": ""
+        },
+        {
+          "id": "front_door_right",
+          "name": "Передні двері праві",
+          "name_en": "Front door, right",
+          "coef": 1.8,
+          "area_m2": 0.85,
+          "note": ""
+        },
+        {
+          "id": "rear_door_left",
+          "name": "Задні двері ліві",
+          "name_en": "Rear door, left",
+          "coef": 1.6,
+          "area_m2": 0.77,
+          "note": ""
+        },
+        {
+          "id": "rear_door_right",
+          "name": "Задні двері праві",
+          "name_en": "Rear door, right",
+          "coef": 1.6,
+          "area_m2": 0.77,
+          "note": ""
+        },
+        {
+          "id": "quarter_panel_left",
+          "name": "Задня боковина ліва",
+          "name_en": "Quarter panel, left",
+          "coef": 2.0,
+          "area_m2": 0.77,
+          "note": ""
+        },
+        {
+          "id": "quarter_panel_right",
+          "name": "Задня боковина права",
+          "name_en": "Quarter panel, right",
+          "coef": 2.0,
+          "area_m2": 0.77,
+          "note": ""
+        },
+        {
+          "id": "trunk_lid",
+          "name": "Кришка багажника",
+          "name_en": "Trunk lid",
+          "coef": 1.6,
+          "area_m2": 0.9,
+          "note": ""
+        },
+        {
+          "id": "rear_panel",
+          "name": "Задня панель (за бампером)",
+          "name_en": "Rear body panel (behind bumper)",
+          "coef": 0.7,
+          "area_m2": 0.23,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "group": "bumpers",
+      "icon": "car-back",
+      "parts": [
+        {
+          "id": "front_bumper",
+          "name": "Передній бампер",
+          "name_en": "Front bumper",
+          "coef": 2.0,
+          "area_m2": 0.81,
+          "note": ""
+        },
+        {
+          "id": "rear_bumper",
+          "name": "Задній бампер",
+          "name_en": "Rear bumper",
+          "coef": 1.8,
+          "area_m2": 0.77,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "group": "sills_pillars",
+      "icon": "car-door",
+      "parts": [
+        {
+          "id": "rocker_left",
+          "name": "Поріг лівий",
+          "name_en": "Rocker panel, left",
+          "coef": 0.8,
+          "area_m2": 0.27,
+          "note": ""
+        },
+        {
+          "id": "rocker_right",
+          "name": "Поріг правий",
+          "name_en": "Rocker panel, right",
+          "coef": 0.8,
+          "area_m2": 0.27,
+          "note": ""
+        },
+        {
+          "id": "a_pillar_left",
+          "name": "Передня стійка ліва",
+          "name_en": "A-pillar, left",
+          "coef": 0.55,
+          "area_m2": 0.11,
+          "note": ""
+        },
+        {
+          "id": "a_pillar_right",
+          "name": "Передня стійка права",
+          "name_en": "A-pillar, right",
+          "coef": 0.55,
+          "area_m2": 0.11,
+          "note": ""
+        },
+        {
+          "id": "b_pillar_left",
+          "name": "Центральна стійка ліва",
+          "name_en": "B-pillar, left",
+          "coef": 0.45,
+          "area_m2": 0.14,
+          "note": ""
+        },
+        {
+          "id": "b_pillar_right",
+          "name": "Центральна стійка права",
+          "name_en": "B-pillar, right",
+          "coef": 0.45,
+          "area_m2": 0.14,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "group": "mirrors_trim",
+      "icon": "mirror",
+      "parts": [
+        {
+          "id": "mirror_left",
+          "name": "Дзеркало ліве",
+          "name_en": "Mirror, left",
+          "coef": 0.5,
+          "area_m2": 0.06,
+          "note": ""
+        },
+        {
+          "id": "mirror_right",
+          "name": "Дзеркало праве",
+          "name_en": "Mirror, right",
+          "coef": 0.5,
+          "area_m2": 0.06,
+          "note": ""
+        },
+        {
+          "id": "fuel_door",
+          "name": "Лючок бензобака",
+          "name_en": "Fuel door",
+          "coef": 0.3,
+          "area_m2": 0.03,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "group": "underhood_inner",
+      "icon": "engine",
+      "parts": [
+        {
+          "id": "hood_underside",
+          "name": "Капот зсередини",
+          "name_en": "Hood underside",
+          "coef": 1.35,
+          "area_m2": 1.26,
+          "note": ""
+        },
+        {
+          "id": "engine_bay",
+          "name": "Моторний відсік",
+          "name_en": "Engine bay",
+          "coef": 5.4,
+          "area_m2": 2.7,
+          "note": ""
+        },
+        {
+          "id": "radiator_support",
+          "name": "Панель радіатора",
+          "name_en": "Radiator support",
+          "coef": 1.1,
+          "area_m2": 0.36,
+          "note": ""
+        },
+        {
+          "id": "door_jambs",
+          "name": "Дверні прорізи",
+          "name_en": "Door jambs",
+          "coef": 2.25,
+          "area_m2": 1.08,
+          "note": ""
+        },
+        {
+          "id": "trunk_opening",
+          "name": "Проріз багажника",
+          "name_en": "Trunk / liftgate opening",
+          "coef": 1.1,
+          "area_m2": 0.54,
+          "note": ""
+        }
+      ]
+    }
+  ]
+}
