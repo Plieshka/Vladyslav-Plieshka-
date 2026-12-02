@@ -1,0 +1,29 @@
+{
+  "app": {
+    "title": "Paint Calculator"
+  },
+  "common": {
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "home": {
+    "title": "Estimates",
+    "empty": "No saved estimates yet",
+    "newEstimate": "New estimate",
+    "settings": "Settings"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "about": "About"
+  },
+  "languages": {
+    "uk": "Українська",
+    "ru": "Русский",
+    "en": "English"
+  },
+  "disclaimer": {
+    "text": "Coefficients are approximate and do not replace insurance estimating systems (Mitchell, Audatex, CCC ONE)."
+  }
+}

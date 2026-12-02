@@ -1,0 +1,29 @@
+{
+  "app": {
+    "title": "Paint Calculator"
+  },
+  "common": {
+    "back": "Назад",
+    "save": "Зберегти",
+    "cancel": "Скасувати"
+  },
+  "home": {
+    "title": "Розрахунки",
+    "empty": "Ще немає збережених розрахунків",
+    "newEstimate": "Новий розрахунок",
+    "settings": "Налаштування"
+  },
+  "settings": {
+    "title": "Налаштування",
+    "language": "Мова",
+    "about": "Про застосунок"
+  },
+  "languages": {
+    "uk": "Українська",
+    "ru": "Русский",
+    "en": "English"
+  },
+  "disclaimer": {
+    "text": "Коефіцієнти орієнтовні й не замінюють страхові системи оцінки (Mitchell, Audatex, CCC ONE)."
+  }
+}
